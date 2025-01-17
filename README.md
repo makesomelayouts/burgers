@@ -1,1 +1,1 @@
-[live demo](https://makesomelayouts.github.io/burgers/)
+[live demo](burgers-psi.vercel.app/)
